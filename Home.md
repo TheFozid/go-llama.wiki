@@ -41,7 +41,7 @@ docker compose up -d
 ```
 
 Access your instance at:  
-➡️ http://localhost:8070
+➡️ http://localhost:8070/go-llama
 
 ---
 
