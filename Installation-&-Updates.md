@@ -29,7 +29,7 @@ This will start:
 
 Access via:
 ```
-http://localhost:8070
+http://localhost:8070/go-llama
 ```
 
 ---
