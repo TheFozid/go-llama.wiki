@@ -7,7 +7,6 @@
 ## 📚 Contents
 
 - [Installation & Updates](./Installation-&-Updates)
-- [Developer Installation](./Developer-Installation)
 - [Configuration](./Configuration)
 - [LLMs / llama.cpp](./LLMs-&-llama.cpp)
 - [SearXNG Integration](./SearXNG)
