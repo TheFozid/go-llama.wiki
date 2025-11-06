@@ -6,7 +6,6 @@ This is where most of the settings are made.
 Set the port, subpath and host ip here (default settings will work for most people).  
 Please ensure you change the jwtsecret to a long (32+ characters) random string.
 ```
-{
   "server": {
     "host": "0.0.0.0",
     "port": 8070,
@@ -45,8 +44,6 @@ Again, if you run searxng inside docker, you will need to replace the IP address
 You can adjust how many results get passed to the llm model by changing max_results.  
 You can also disable web search entirely by setting it to o.
 ```
-
-  ],
   "searxng": {
     "url": "http://192.168.1.4:8123/search",
     "max_results": 10
