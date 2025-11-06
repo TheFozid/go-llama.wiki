@@ -27,8 +27,8 @@ Next ensure the settings for postgres and redis match the values in the docker-c
 ```
 Next set the details of your llm model's server and details.  
 You can add as few or as many models as you like.  
-The name is how you want the model to show up in the UI.
-The URL needs to be based on how this apps docker container can access the models.
+The name is how you want the model to show up in the UI.  
+The URL needs to be based on how this apps docker container can access the models.  
 If your models are also running inside a docker container, the IP address should be the models container name.  
 You can also set the context length limit here.
 ```
