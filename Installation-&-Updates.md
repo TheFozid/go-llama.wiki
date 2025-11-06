@@ -52,7 +52,7 @@ cd go-llama
 cp config.sample.json config.json
 cp docker-compose.yml.sample docker-compose.yml
 ```
-Edit docker-compose.yml by replacing the words "SAMPLE" with your chosen unique items
+Edit docker-compose.yml by replacing the words "SAMPLE" with your chosen unique items  
 Edit config.json with your specific settings and replacing the JWTsecret
 ```
 docker compose up --build -d
