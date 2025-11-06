@@ -16,6 +16,7 @@ curl -L -o config.json https://raw.githubusercontent.com/TheFozid/go-llama/main/
 # Edit config with your DB, Redis, LLM and SearxNG settings
 ```
 nano config.json
+nano docker-compose.yml
 ```
 # Start the services
 ```
